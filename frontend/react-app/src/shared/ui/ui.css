@@ -1,0 +1,65 @@
+/* Residual helpers for shared/ui — prefer Tailwind utilities on new code. */
+
+.ui-btn__spinner {
+  display: inline-block;
+  width: 0.875rem;
+  height: 0.875rem;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 999px;
+  animation: ui-spin 0.6s linear infinite;
+}
+
+@keyframes ui-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ui-toasts {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: min(24rem, calc(100vw - 2rem));
+}
+
+.ui-toast {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  box-shadow: 0 4px 16px rgb(15 23 42 / 10%);
+  font-size: 0.875rem;
+}
+
+.ui-toast[data-tone='success'] {
+  border-color: #bbf7d0;
+  background: #f0fdf4;
+}
+
+.ui-toast[data-tone='warning'] {
+  border-color: #fde68a;
+  background: #fffbeb;
+}
+
+.ui-toast[data-tone='danger'] {
+  border-color: #fecaca;
+  background: #fef2f2;
+}
+
+.ui-toast__close {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: var(--muted-foreground);
+}

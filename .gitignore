@@ -1,0 +1,69 @@
+# --- Secrets / local env (never commit) ---
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Keys and credentials
+**/keys/
+**/*.pem
+**/*.key
+**/credentials*.json
+secrets/
+
+# --- Dependencies ---
+node_modules/
+**/node_modules/
+
+# --- Builds / caches ---
+backend/target/
+frontend/react-app/dist/
+frontend/react-app/dist-ssr/
+*.class
+*.jar
+*.war
+*.ear
+*.tsbuildinfo
+.vite/
+.turbo/
+.cache/
+
+# --- Local runtime data / tools ---
+.data/
+.tools/
+data/files/
+backend/data/
+*.pid
+*.log
+logs/
+tmp/
+temp/
+hs_err_pid*
+replay_pid*
+
+# --- IDE / OS ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+!.vscode/extensions.json
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- Test / coverage ---
+.coverage/
+coverage/
+.jacoco/
+.nyc_output/
+
+# --- Misc ---
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
